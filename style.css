@@ -1,0 +1,856 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-width: 320px;
+}
+
+.nav1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: rgb(246, 245, 245);
+}
+
+.nav1 img {
+    width: 40px;
+}
+
+.nav1 ul {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.nav2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    position: relative;
+}
+
+.nav2 img {
+    width: 50px;
+}
+
+.menu {
+    display: none;
+    gap: 20px;
+    list-style: none;
+}
+
+.menu li {
+    margin-left: 15px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.search-container {
+    display: none;
+}
+
+.search-container input {
+    border: none;
+    font-size: 16px;
+    padding: 10px 10px;
+    border-radius: 20px;
+    background-color: rgb(246, 245, 245);
+}
+
+.icons {
+    display: flex;
+    gap: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.menu-icon {
+    display: block;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.mobile-menu {
+    display: none;
+    flex-direction: column;
+    background-color: white;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.mobile-menu li {
+    padding: 10px;
+    text-align: center;
+    font-size: 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+.add {
+    background-color: rgb(246, 245, 245);
+    padding: 5px;
+    text-align: center;
+    font-size: 20px;
+
+    p {
+        margin-top: 20px;
+        font-size: 14px;
+        text-decoration: underline;
+        font-weight: bold;
+    }
+}
+
+.hero {
+    padding: 5px 10px;
+    text-align: center;
+}
+
+.hero img {
+    padding: 5px 40px;
+    width: 100%;
+    height: auto;
+}
+
+.hero h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: red;
+}
+
+.hero h2 {
+    font-size: 24px;
+    font-weight: 100;
+}
+
+.hero p {
+    font-size: 14px;
+}
+
+.hero .btn-container {
+    margin-top: 10px;
+}
+
+.hero button {
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.section-1 {
+    padding: 10px;
+    text-align: center;
+}
+
+.section-1 p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.section-1 .image-container-1 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.section-1 img {
+    width: 30%;
+    height: auto;
+}
+
+.section-1 ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    flex-wrap: wrap;
+    font-size: 14px;
+}
+
+.shop-section {
+    padding: 10px;
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.shop-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.slider-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.shoe-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 10px;
+    padding: 10px;
+    scrollbar-width: none;
+    white-space: nowrap;
+    width: 100%;
+}
+
+.shoe-grid::-webkit-scrollbar {
+    display: none;
+}
+
+.shoe-card {
+    background-color: #f9f9f9;
+    padding: 8px;
+    border-radius: 10px;
+    text-align: center;
+    width: 150px;
+    flex: 0 0 auto;
+}
+
+.shoe-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.shoe-name {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.dont-miss-section {
+    padding: 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.image-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.image-container img {
+    width: 50%;
+    height: auto;
+
+}
+
+
+
+.container {
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.small-text {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.big-text {
+    font-size: 30px;
+    font-weight: 900;
+    margin: 10px 0;
+}
+
+.sub-text {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.shop-button {
+    display: inline-block;
+    background-color: black;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.shop-button:hover {
+    background-color: #333;
+}
+
+.title {
+    text-align: left;
+    margin-left: 30px;
+    font-size: 24px;
+    padding: 20px 10px;
+}
+
+.slider-container {
+    width: 100%;
+    max-width: 100%;
+    margin: auto;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 20px 0;
+}
+
+.slider-container::-webkit-scrollbar {
+    display: none;
+}
+
+.slider {
+    display: flex;
+    gap: 10px;
+}
+
+.slide {
+    width: 100%;
+    max-width: 300px;
+    background-color: rgb(247, 244, 244);
+    border-radius: 8px;
+    text-align: center;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.slide img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.shoe-title {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.shoe-category {
+    font-size: 14px;
+    color: gray;
+}
+
+.price {
+    padding-bottom: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+.slider-container-1 {
+    padding: 20px 0;
+    margin: 0 auto;
+    width: 90%;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.slider-container-1::-webkit-scrollbar {
+    display: none;
+}
+
+.slider-1 {
+    display: flex;
+    gap: 10px;
+    padding: 0 10px;
+}
+
+.slide-1 {
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+    width: 250px;
+    height: 180px;
+}
+
+.slide-1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sport-tag {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+.member-benefits {
+    width: 90%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.scroll-container {
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 10px;
+    scroll-behavior: smooth;
+}
+
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%; 
+    width: 350px; 
+    height: 450px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #ddd;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-content {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+}
+
+.category {
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+h3 {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+button {
+    background-color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: lightgray;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    max-width: 80%;
+    margin: 50px auto;
+    gap: 20px;
+    flex-wrap: wrap; 
+}
+
+.menu-column {
+    flex: 1;
+    min-width: 200px;
+}
+
+h3 {
+    text-align: center;
+    padding: 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+ul {
+    line-height: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul li {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+ul li a {
+    text-align: center;
+    text-decoration: none;
+    color: gray;
+    font-size: 16px;
+    transition: color 0.3s;
+    font-weight: 600;
+}
+
+ul li a:hover {
+    color: black;
+}
+
+footer {
+    background-color: #fff;
+    padding: 40px 60px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    max-width: 80%;
+    margin: 0 auto;
+    flex-wrap: wrap; 
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    font-size: 16px;
+    color: black;
+    flex-wrap: wrap; 
+}
+
+.legal-links a {
+    text-decoration: none;
+    color: black;
+    margin-left: 15px;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.legal-links a:hover {
+    color: black;
+}
+
+
+
+
+@media (min-width: 480px) {
+    .nav1 ul {
+        font-size: 14px;
+    }
+
+    .menu {
+        display: flex;
+        gap: 10px;
+    }
+
+    .menu-icon {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero button {
+        font-size: 16px;
+    }
+
+    .section-1 p {
+        font-size: 22px;
+    }
+
+    .section-1 ul {
+        font-size: 16px;
+    }
+
+    .shop-section {
+        padding: 15px;
+        max-width: 768px;
+    }
+
+    .shop-title {
+        font-size: 20px;
+    }
+
+    .shoe-grid {
+        gap: 15px;
+    }
+
+    .shoe-card {
+        width: 180px;
+        padding: 10px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .big-text {
+        font-size: 40px;
+    }
+
+    .sub-text {
+        font-size: 16px;
+    }
+
+    .shop-button {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+    .slider-container {
+        max-width: 90%;
+    }
+
+    .slide {
+        max-width: 200px;
+    }
+    .slide-1 {
+        width: 300px;
+        height: 200px;
+    }
+    .card {
+        max-width: 150px; 
+    }
+    h3 {
+        font-size: 16px;
+    }
+    ul li a {
+        font-size: 14px;
+    }
+}
+
+
+@media (min-width: 768px) {
+    .nav1 {
+        padding: 10px 20px;
+    }
+
+    .nav2 {
+        padding: 15px 20px;
+    }
+
+    .search-container {
+        display: block;
+    }
+
+    .hero h1 {
+        font-size: 80px;
+    }
+
+    .hero h2 {
+        font-size: 50px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .hero button {
+        font-size: 18px;
+        padding: 10px 20px;
+    }
+
+    .section-1 {
+        padding: 20px 60px;
+    }
+
+    .section-1 p {
+        font-size: 26px;
+    }
+
+    .section-1 ul {
+        font-size: 18px;
+        gap: 80px;
+    }
+
+    .shop-section {
+        padding: 20px;
+        max-width: 1200px;
+    }
+
+    .shop-title {
+        font-size: 22px;
+    }
+
+    .shoe-grid {
+        gap: 20px;
+    }
+
+    .shoe-card {
+        width: 200px;
+        padding: 12px;
+    }
+
+    .dont-miss-section {
+        padding: 30px 40px;
+        text-align: left;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .image-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+
+    }
+
+    .image-container img {
+        width: 48%;
+    }
+
+    .big-text {
+        font-size: 50px;
+    }
+
+    .sub-text {
+        font-size: 18px;
+    }
+    .slider-container {
+        max-width: 80%;
+    }
+
+    .slide {
+        max-width: 250px;
+    }
+    .slider-1 {
+        gap: 15px;
+    }
+    .slide-1 {
+        width: 350px;
+        height: 220px;
+    }
+    .card {
+        max-width: 200px;
+    }
+    .menu-container {
+        gap: 20px;
+    }
+    .footer-container {
+        gap: 40px;
+    }
+    .footer-bottom {
+        flex-direction: row;
+        text-align: center; 
+    }
+}
+
+@media (min-width: 1200px) {
+    .nav1 {
+        padding: 15px 40px;
+    }
+
+    .nav2 {
+        padding: 20px 50px;
+    }
+
+    .hero h1 {
+        font-size: 140px;
+        margin-top: -160px;
+    }
+
+    .hero h2 {
+        font-size: 80px;
+    }
+
+    .hero p {
+        font-size: 20px;
+    }
+
+    .hero button {
+        font-size: 20px;
+        padding: 12px 24px;
+    }
+
+    .section-1 {
+        padding: 30px 100px;
+    }
+
+    .section-1 p {
+        font-size: 30px;
+    }
+
+    .section-1 ul {
+        font-size: 20px;
+        gap: 230px;
+    }
+
+    .shop-section {
+        padding: 30px 80px;
+        max-width: 100%;
+    }
+
+    .shop-title {
+        font-size: 24px;
+    }
+
+    .shoe-card {
+        width: 250px;
+        padding: 15px;
+    }
+
+    .dont-miss-section {
+        padding: 40px 60px;
+    }
+
+    .image-container img {
+        width: 50%;
+    }
+
+    .big-text {
+        font-size: 60px;
+    }
+    .slider-container {
+        max-width: 90%;
+    }
+
+    .slide {
+        max-width: 300px;
+    }
+    .slide-1 {
+        width: 400px;
+        height: 250px;
+    }
+    .card {
+        max-width: 250px;
+    }
+    .footer-container {
+        gap: 100px;
+    }
+    .footer-bottom {
+        font-size: 16px;
+    }
+}
